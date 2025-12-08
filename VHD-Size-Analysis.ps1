@@ -1,12 +1,12 @@
 ﻿### VHD Size Analysis  ###
 ### Ray Smalley        ###
 ### Created 04.24.2018 ###
-### Updated 06.12.2025 ###
+### Updated 12.08.2025 ###
 
 
 # Download the latest version of script
 $ProgressPreference = 'SilentlyContinue'
-Invoke-WebRequest https://raw.githubusercontent.com/RaySmalley/VHDSizeAnalysis/main/vhd-size-analysis.ps1 -OutFile $PSCommandPath
+Invoke-WebRequest https://raw.githubusercontent.com/415Group-Ray/VHDSizeAnalysis/main/VHD-Size-Analysis.ps1 -OutFile $PSCommandPath
 
 # Test for elevation
 if (!([Security.Principal.WindowsPrincipal][Security.Principal.WindowsIdentity]::GetCurrent()).IsInRole([Security.Principal.WindowsBuiltInRole] "Administrator")) {
